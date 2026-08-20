@@ -1,16 +1,24 @@
 ## Hi there 👋
 
-<!--
-**shreektech/shreektech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓B.Tech CSE Student
+💻Learning C, C++ & Pyhton
+🚀Interested in Software Development
 
-Here are some ideas to get you started:
+## 🛠️ Currently Learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- C
+- C++
+- Python
+- Git & Github
+- Data Structures & Algorithms
+
+## 🎯 Goals
+
+-Build real-world projects
+-Improve problem-solving
+-Learn DSA
+-Contribute to open source
+
+## 📌 Projects
+
+Coming soon...
