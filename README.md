@@ -1,24 +1,36 @@
 ## Hi there 👋
 
-🎓B.Tech CSE Student
-💻Learning C, C++ & Pyhton
-🚀Interested in Software Development
+🎓 BCA Data Analytics Student  
+🔐 Aspiring Cyber Security Professional  
+💻 Exploring Cyber Security, Ethical Hacking & Data Analytics  
+🚀 Passionate about technology and continuous learning.
 
 ## 🛠️ Currently Learning
-
-- C
-- C++
+- C Programming
 - Python
-- Git & Github
-- Data Structures & Algorithms
+- C++
+- Cyber Security Fundamentals
+- Computer Networking
+- Linux
+- Git & GitHub
+- Data Analytics
 
 ## 🎯 Goals
+- Build real-world projects
+- Explore Ethical Hacking
+- Learn Network Security
+- Develop practical Cyber Security skills
+- Improve problem-solving abilities
 
--Build real-world projects
--Improve problem-solving
--Learn DSA
--Contribute to open source
+## 🔐 Areas of Interest
+- Cyber Security
+- Ethical Hacking
+- Network Security
+- Information Security
+- Data Analytics
 
 ## 📌 Projects
+Coming Soon...
 
-Coming soon...
+## 🌱 Always Learning
+Learning, exploring and growing in the world of technology!
